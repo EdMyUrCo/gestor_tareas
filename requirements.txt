@@ -1,0 +1,4 @@
+# Este proyecto no requiere librerías externas.
+# Funciona solo con la librería estándar de Python.
+
+rich==13.9.4
